@@ -15,3 +15,8 @@
 .site-header nav a{transition:background-color .2s,border-color .2s,color .2s}
 .site-header nav a:focus-visible{outline:2px solid #d5a75a;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.site-header nav a{transition:none}}
+
+/* Keep release cards readable on phones and avoid stretched empty space. */
+.works{align-items:start}
+.work-body .release-links{margin-top:12px}
+@media(max-width:600px){.works{grid-template-columns:minmax(0,1fr)}}
