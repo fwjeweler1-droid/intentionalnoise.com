@@ -20,7 +20,32 @@
   <meta name="twitter:image" content="https://intentionalnoise.com/office.png">
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
-  
+  <style>
+    .merch-intro {margin-bottom:2rem}
+    .merch-intro .links {margin:1.25rem 0 0}
+    .merch-frame {background:#191612;border:1px solid var(--border);border-radius:12px;padding:clamp(14px,3vw,28px);box-shadow:0 8px 24px #0004}
+    .merch-top {display:flex;flex-wrap:wrap;gap:12px 24px;align-items:start;justify-content:space-between}
+    .merch-top h2 {margin-bottom:.5rem}
+    .merch-top p {margin:.25rem 0}
+    .merch-top .links {margin:0}
+    .merch-jumps {margin:1.25rem 0 1.75rem;padding:0 0 1rem;border-bottom:1px solid var(--border);gap:12px 20px}
+    .merch-collection {scroll-margin-top:1rem}
+    .merch-collection + .merch-collection {margin-top:2rem}
+    .merch-collection h3 {margin:0 0 1rem;font-size:clamp(1.05rem,2.3vw,1.4rem)}
+    .merch-grid {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+    .merch-product {background:#201c17;border:1px solid var(--border);border-radius:8px;overflow:hidden;min-width:0}
+    .merch-product:hover {border-color:var(--gold)}
+    .merch-product-link {display:flex;flex-direction:column;height:100%;color:inherit;text-decoration:none}
+    .merch-product-link:focus-visible {outline-offset:-4px}
+    .merch-product img {background:#f2efea;width:100%;height:auto;aspect-ratio:1;object-fit:contain;display:block}
+    .merch-product-body {display:flex;flex-direction:column;gap:7px;padding:12px;flex:1}
+    .merch-product h4 {font-size:1rem;line-height:1.25;margin:0;overflow-wrap:anywhere}
+    .merch-price {font-weight:700;color:var(--gold)}
+    .merch-view {font-size:.9rem;margin-top:auto;color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+    .merch-note {margin:.9rem 0 0;font-size:.85rem}
+    @media(max-width:900px){.merch-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:560px){.merch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.merch-product-body{padding:10px}.merch-frame{padding:12px}}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,8 +55,9 @@
   </header>
   
   <main id="main" tabindex="-1">
+  <div class="merch-intro"><h1>Intentional Noise Merchandise</h1><nav class="links" aria-label="Shopping options"><a href="#thanksgiving-2026">Thanksgiving CD</a><a href="#merch">Shop merchandise</a></nav></div>
   <section id="thanksgiving-2026" aria-labelledby="thanksgiving-2026-heading">
-    <h1 id="thanksgiving-2026-heading">FREE Thanksgiving CD — physical copy</h1>
+    <h2 id="thanksgiving-2026-heading">FREE Thanksgiving CD — physical copy</h2>
     <div class="featured-release">
       <div class="featured-body" style="grid-column:1/-1">
         <span class="badge">Offer ends December 31, 2026</span>
@@ -47,7 +73,241 @@
       </div>
     </div>
   </section>
-  <section id="merch"><h1>Merchandise</h1><p>Find Intentional Noise artwork on clothing, mugs, posters and more at our official merchandise store.</p><div class="links"><a class="" href="https://direct.distrokid.com/intentionalnoise/home" target="_blank" rel="noopener noreferrer">Shop official merch<span class="sr-only"> (opens in a new tab)</span></a></div></section></main>
+  <section id="merch" class="merch-frame" aria-labelledby="merch-heading">
+    <div class="merch-top">
+      <div><h2 id="merch-heading">Shop official merchandise</h2>
+      <p>Original release artwork on apparel, mugs, tote bags and posters.</p></div>
+      <div class="links"><a href="https://direct.distrokid.com/intentionalnoise/home" target="_blank" rel="noopener noreferrer">Open live store / cart ↗</a></div>
+    </div>
+    <p class="small">Choose an item to select available options and add it to your DistroKid Direct cart. Shipping, taxes and final prices are confirmed at checkout. The CD giveaway above uses a separate checkout.</p>
+    <nav class="merch-jumps" aria-label="Merchandise collections">
+      <a href="#collection-protecting-who">Who's Protecting Who ?</a>
+      <a href="#collection-do-you-get-it-yet">Do You Get It Yet ?</a>
+      <a href="#collection-beautiful-chapters">Beautiful Chapters</a>
+      <a href="#collection-sittin-on-the-fence">Sittin' On The Fence</a>
+    </nav>
+    <section class="merch-collection" id="collection-protecting-who" aria-labelledby="heading-protecting-who">
+      <h3 id="heading-protecting-who">Who's Protecting Who ?</h3>
+      <div class="merch-grid">
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1546268-who-s-protecting-who-t-shirt" target="_blank" rel="noopener noreferrer" aria-label="Who's Protecting Who ? - T-Shirt — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/bdbe5463d06bda594569bb003c5344844615f378/original/680baa31-45f6-460a-bb46-38746469ddb0.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Who's Protecting Who ? - T-Shirt" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>T-Shirt</h4>
+              <span class="merch-price">$25.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1546271-who-s-protecting-who-pullover-hoodie" target="_blank" rel="noopener noreferrer" aria-label="Who's Protecting Who ? - Pullover Hoodie — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/3b4f28d8c9542045e021fb4178f6386af34369c8/original/0487a8a1-239d-4aad-a743-742dd752b13d.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Who's Protecting Who ? - Pullover Hoodie" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Pullover Hoodie</h4>
+              <span class="merch-price">$46.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1546269-who-s-protecting-who-11oz-ceramic-mug" target="_blank" rel="noopener noreferrer" aria-label="Who's Protecting Who ? - 11oz Ceramic Mug — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/0c81d42352d0faa5565c71e03fb43f832dd01307/original/50e9dc43-8e56-416f-91f8-54c1d5901b99.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Who's Protecting Who ? - 11oz Ceramic Mug" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>11oz Ceramic Mug</h4>
+              <span class="merch-price">$13.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1546270-who-s-protecting-who-tote-bag" target="_blank" rel="noopener noreferrer" aria-label="Who's Protecting Who ? - Tote bag — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/4ba27160dc133ae0c6e2a8df47a5c49f2c4b2f32/original/72e5d2f5-f0ad-4e01-b854-f506839f086f.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Who's Protecting Who ? - Tote bag" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Tote bag</h4>
+              <span class="merch-price">$26.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1546272-who-s-protecting-who-fine-art-poster" target="_blank" rel="noopener noreferrer" aria-label="Who's Protecting Who ? - Fine Art Poster — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/65801ee8df2528c5e7e479262d3787ab4e52e86e/original/f060794e-de22-4a95-acb8-bad76c60ecaa.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Who's Protecting Who ? - Fine Art Poster" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Fine Art Poster</h4>
+              <span class="merch-price">$22.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="merch-collection" id="collection-do-you-get-it-yet" aria-labelledby="heading-do-you-get-it-yet">
+      <h3 id="heading-do-you-get-it-yet">Do You Get It Yet ?</h3>
+      <div class="merch-grid">
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537736-do-you-get-it-yet-t-shirt" target="_blank" rel="noopener noreferrer" aria-label="Do You Get It Yet ? - T-Shirt — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/b6b61a54d30ff2b35d04aa7940dc92c879b9d64c/original/cbf89406-0917-49fc-8693-8b7e439a8442.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Do You Get It Yet ? - T-Shirt" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>T-Shirt</h4>
+              <span class="merch-price">$25.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537739-do-you-get-it-yet-pullover-hoodie" target="_blank" rel="noopener noreferrer" aria-label="Do You Get It Yet ? - Pullover Hoodie — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/6c01d7f6a42ab0abd2f5b346356012fbbee0bdfe/original/f8871a91-2f7e-4203-91f8-3884cad788bd.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Do You Get It Yet ? - Pullover Hoodie" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Pullover Hoodie</h4>
+              <span class="merch-price">$46.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537737-do-you-get-it-yet-11oz-ceramic-mug" target="_blank" rel="noopener noreferrer" aria-label="Do You Get It Yet ? - 11oz Ceramic Mug — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/38c5825c1db3d51c145acdfe315e66b4997b9eef/original/4485f969-e4b3-408c-b3ef-38ef3d05d06c.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Do You Get It Yet ? - 11oz Ceramic Mug" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>11oz Ceramic Mug</h4>
+              <span class="merch-price">$10.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537738-do-you-get-it-yet-tote-bag" target="_blank" rel="noopener noreferrer" aria-label="Do You Get It Yet ? - Tote bag — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/0069b6a5d45799d8fb1582982345ffad081907e9/original/9ab1c874-a203-43d8-bebe-123cf0be7a8c.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Do You Get It Yet ? - Tote bag" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Tote bag</h4>
+              <span class="merch-price">$26.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537740-do-you-get-it-yet-fine-art-poster" target="_blank" rel="noopener noreferrer" aria-label="Do You Get It Yet ? - Fine Art Poster — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/4f759454399376ede7c5036d366037c548712695/original/ce630e0e-9d65-47ec-aba1-32adf7c9de80.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Do You Get It Yet ? - Fine Art Poster" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Fine Art Poster</h4>
+              <span class="merch-price">$22.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="merch-collection" id="collection-beautiful-chapters" aria-labelledby="heading-beautiful-chapters">
+      <h3 id="heading-beautiful-chapters">Beautiful Chapters</h3>
+      <div class="merch-grid">
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537594-beautiful-chapters-t-shirt" target="_blank" rel="noopener noreferrer" aria-label="Beautiful Chapters - T-Shirt — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/bf0d4e51744ba0b10bc453214f36d791bb2397bc/original/248bd8fc-decd-48f9-beba-c569261840f2.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Beautiful Chapters - T-Shirt" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>T-Shirt</h4>
+              <span class="merch-price">$25.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537597-beautiful-chapters-pullover-hoodie" target="_blank" rel="noopener noreferrer" aria-label="Beautiful Chapters - Pullover Hoodie — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/7c64ce5f525c29c7080ee2c5d5c4aa7197069bbe/original/1307c183-9f7e-4500-81d1-d0ea03ba68c3.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Beautiful Chapters - Pullover Hoodie" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Pullover Hoodie</h4>
+              <span class="merch-price">$46.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537595-beautiful-chapters-11oz-ceramic-mug" target="_blank" rel="noopener noreferrer" aria-label="Beautiful Chapters - 11oz Ceramic Mug — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/e7b349aa786fa8e04760fb1ce60ef8364ceae967/original/f62717e8-de52-4650-9f8a-e171279a300e.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Beautiful Chapters - 11oz Ceramic Mug" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>11oz Ceramic Mug</h4>
+              <span class="merch-price">$13.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537596-beautiful-chapters-tote-bag" target="_blank" rel="noopener noreferrer" aria-label="Beautiful Chapters - Tote bag — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/5c105b66b19a2800dc35750c1ba87240192254f1/original/886348bc-1c73-4ba6-a12d-68b267417018.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Beautiful Chapters - Tote bag" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Tote bag</h4>
+              <span class="merch-price">$26.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1537598-beautiful-chapters-fine-art-poster" target="_blank" rel="noopener noreferrer" aria-label="Beautiful Chapters - Fine Art Poster — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/baa4918d514665fe858ba04f0c59d074da0e925f/original/26424e6c-f4c5-4dca-bac4-c884f8bee79c.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Beautiful Chapters - Fine Art Poster" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Fine Art Poster</h4>
+              <span class="merch-price">$22.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="merch-collection" id="collection-sittin-on-the-fence" aria-labelledby="heading-sittin-on-the-fence">
+      <h3 id="heading-sittin-on-the-fence">Sittin' On The Fence</h3>
+      <div class="merch-grid">
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1469686-sittin-on-the-fence-t-shirt" target="_blank" rel="noopener noreferrer" aria-label="Sittin' On The Fence - T-Shirt — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/15b86a5fa7662a1a6e217e09661ddfb33755fe93/original/aa616793-03f2-4d65-84d0-d5fd9b3c4969.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Sittin' On The Fence - T-Shirt" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>T-Shirt</h4>
+              <span class="merch-price">$25.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1469689-sittin-on-the-fence-pullover-hoodie" target="_blank" rel="noopener noreferrer" aria-label="Sittin' On The Fence - Pullover Hoodie — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/20f4be717b52be12a8df0925b0ec03af28e3c553/original/3293dba6-5708-4859-8915-4f1da8817669.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Sittin' On The Fence - Pullover Hoodie" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Pullover Hoodie</h4>
+              <span class="merch-price">$46.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1469687-sittin-on-the-fence-11oz-ceramic-mug" target="_blank" rel="noopener noreferrer" aria-label="Sittin' On The Fence - 11oz Ceramic Mug — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/72b8ca49f3cdce1a673755886e80a12f6f1a4623/original/2a3ed4f7-60d4-4815-a40b-f6898ade660c.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Sittin' On The Fence - 11oz Ceramic Mug" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>11oz Ceramic Mug</h4>
+              <span class="merch-price">$13.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1469688-sittin-on-the-fence-tote-bag" target="_blank" rel="noopener noreferrer" aria-label="Sittin' On The Fence - Tote bag — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/e934593dd91d12b6b69ae4fbd77688b2faaaa22c/original/a6e681c2-4200-4199-b25b-76a64ffc04be.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Sittin' On The Fence - Tote bag" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Tote bag</h4>
+              <span class="merch-price">$26.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="merch-product">
+          <a class="merch-product-link" href="https://direct.distrokid.com/intentionalnoise/product/1469690-sittin-on-the-fence-fine-art-poster" target="_blank" rel="noopener noreferrer" aria-label="Sittin' On The Fence - Fine Art Poster — view on DistroKid (opens in a new tab)">
+            <img src="https://images.zoogletools.com/s:bzglfiles/u/1349364/5b9c07210fc876905fae7d773a4761485b9e520a/original/ae54c8a9-01bd-4321-aa66-e636b232327c.png/!!/b%3AW1sicmVzaXplIixbMTIwMCxudWxsLHsid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlLCJmaXQiOiJvdXRzaWRlIn1dXV0%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png" alt="Sittin' On The Fence - Fine Art Poster" loading="lazy" decoding="async" width="240" height="240">
+            <div class="merch-product-body">
+              <h4>Fine Art Poster</h4>
+              <span class="merch-price">$22.00</span>
+              <span class="merch-view">View item <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <p class="small merch-note">Catalog and displayed prices checked December 23, 2026. For updated availability, pricing and order information, <a href="https://direct.distrokid.com/intentionalnoise/home" target="_blank" rel="noopener noreferrer">visit the live DistroKid Direct storefront</a>.</p>
+  </section></main>
   <footer>© 2026 Intentional Noise · One God · One People · One Heart</footer>
 </body>
 </html>
