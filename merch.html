@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Browse official Intentional Noise merchandise: artwork, clothing, mugs, posters and more.">
+  <meta name="description" content="Build your own Intentional Noise custom CD for $19.95 plus shipping and handling, or browse official apparel, mugs, posters and more.">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#171410">
   <title>Official Merchandise | Intentional Noise</title>
@@ -45,6 +45,27 @@
     .merch-note {margin:.9rem 0 0;font-size:.85rem}
     @media(max-width:900px){.merch-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(max-width:560px){.merch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.merch-product-body{padding:10px}.merch-frame{padding:12px}}
+    .custom-cd {border:1px solid #a88759;border-radius:12px;background:#201c17;padding:clamp(18px,4vw,34px);box-shadow:0 8px 24px #0004;scroll-margin-top:1rem}
+    .cd-header {display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:1.25rem}
+    .cd-header h2 {margin:0 0 .3rem;color:var(--gold);font-size:clamp(1.75rem,4vw,2.6rem)}
+    .cd-header p {margin:.35rem 0;max-width:660px}
+    .cd-lead {font-weight:600}
+    .cd-price {display:flex;flex-direction:column;gap:.2rem;align-items:flex-start}
+    .cd-price strong {color:var(--gold);font-size:2rem;line-height:1.15}
+    .cd-price span {font-size:.92rem;color:var(--muted)}
+    .cd-builder form {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,36px);padding-top:1.5rem}
+    .cd-legend {font-weight:700;font-size:1.15rem;color:var(--gold);padding:0;margin:0 0 .4rem}
+    .cd-picker-row {display:flex;gap:8px}
+    .cd-picker-row select {max-width:100%;min-width:0;flex:1;color:#f4e9d6;background:#191612;border:1px solid #a88759;border-radius:4px;padding:12px;font:inherit}
+    .cd-picker-row button {margin:0;white-space:nowrap}
+    .cd-builder input,.cd-builder textarea {background:#191612}
+    .cd-help {margin:.35rem 0}
+    .cd-location {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+    .cd-send {width:100%;background:var(--gold);color:#171410;font-weight:700}
+    .cd-send:hover {background:#fff0d1}
+    .cd-builder [hidden] {display:none!important}
+    @media(max-width:760px){.cd-builder form{grid-template-columns:1fr}.cd-contact{border-top:1px solid var(--border);padding-top:1.25rem}.cd-location{grid-template-columns:1fr;gap:0}}
+    @media(max-width:360px){.cd-picker-row{flex-direction:column}.cd-picker-row button{width:100%}}
   </style>
 </head>
 <body>
@@ -55,7 +76,81 @@
   </header>
   
   <main id="main" tabindex="-1">
-  <div class="merch-intro"><h1>Intentional Noise Merchandise</h1><nav class="links" aria-label="Shopping options"><a href="#thanksgiving-2026">Thanksgiving CD</a><a href="#merch">Shop merchandise</a></nav></div>
+  <div class="merch-intro"><h1>Intentional Noise Merchandise</h1><nav class="links" aria-label="Shopping options"><a href="#custom-cd">Build a custom CD</a><a href="#thanksgiving-2026">Thanksgiving CD</a><a href="#merch">Shop merchandise</a></nav></div>
+  <section id="custom-cd" class="custom-cd" aria-labelledby="custom-cd-heading">
+    <div class="cd-header">
+      <div>
+        <h2 id="custom-cd-heading">Custom CDs available!</h2>
+        <p class="lead cd-lead">Love some tracks and like others &ldquo;not so much?&rdquo;</p>
+        <p>Create your own album from any combination of my tracks. Send us the list — we do the rest!</p>
+      </div>
+      <div class="cd-price"><strong>$19.95</strong><span>+ shipping &amp; handling</span></div>
+    </div>
+    <div class="cd-builder">
+      <form id="custom-cd-form" method="post" action="https://formsubmit.co/376910fd9aad0ac5b1abff5f35ea0202" aria-describedby="cd-privacy cd-order-note">
+        <fieldset>
+          <legend class="cd-legend">Build your album</legend>
+          <div id="cd-picker" hidden>
+            <label for="cd-track-option">Add a track from the catalog</label>
+            <div class="cd-picker-row">
+              <select id="cd-track-option">
+                <option value="">Choose a song</option>
+                <option value="Who’s Protecting Who ?">Who’s Protecting Who ?</option>
+                <option value="Do You Get It Yet ?">Do You Get It Yet ?</option>
+                <option value="Sittin’ on the Fence">Sittin’ on the Fence</option>
+                <option value="The Words in RED">The Words in RED</option>
+                <option value="Beautiful Chapters (Still to Come)">Beautiful Chapters (Still to Come)</option>
+                <option value="Moonie’s Earworm">Moonie’s Earworm</option>
+                <option value="My 2nd Letter to the Lofties">My 2nd Letter to the Lofties</option>
+                <option value="Prejudices">Prejudices</option>
+                <option value="The Ones Left Behind">The Ones Left Behind</option>
+                <option value="Grand Delusion">Grand Delusion</option>
+                <option value="There's Only One">There's Only One</option>
+                <option value="Four!">Four!</option>
+                <option value="Nails">Nails</option>
+                <option value="ADAMMADA">ADAMMADA</option>
+                <option value="One God One Heart">One God One Heart</option>
+                <option value="إله واحد، قلب واحد">إله واحد، قلب واحد</option>
+                <option value="Pandora's Box Has Opened">Pandora's Box Has Opened</option>
+                <option value="Angel's Reach">Angel's Reach</option>
+                <option value="The Cheval Glass">The Cheval Glass</option>
+                <option value="Chaotic Aftermath">Chaotic Aftermath</option>
+                <option value="Wake up America!">Wake up America!</option>
+                <option value="Feels Like Weather">Feels Like Weather</option>
+              </select>
+              <button type="button" id="cd-add-track">Add track</button>
+            </div>
+            <p class="small"><a href="music.html" target="_blank" rel="noopener noreferrer">Listen to the music ↗</a> to choose your favorites.</p>
+          </div>
+          <label for="cd-tracks">Your track list — in playback order</label>
+          <textarea id="cd-tracks" name="track_list" rows="6" maxlength="4000" required placeholder="Enter or select one song per line" aria-describedby="cd-track-help"></textarea>
+          <p id="cd-track-help" class="small cd-help">Add any other Intentional Noise track by title. You can edit the list to change its order.</p>
+          <p class="small" id="cd-track-count" aria-live="polite" hidden></p>
+          <label for="cd-album-title">Name your album <span class="muted">(optional)</span></label>
+          <input id="cd-album-title" type="text" name="album_title" maxlength="120" placeholder="My favorite Intentional Noise tracks">
+        </fieldset>
+        <fieldset class="cd-contact">
+          <legend class="cd-legend">Where should we send your quote?</legend>
+          <label for="cd-name">Your name</label><input id="cd-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+          <label for="cd-email">Email address</label><input id="cd-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <div class="cd-location">
+            <div><label for="cd-country">Shipping country</label><input id="cd-country" name="country" type="text" autocomplete="country-name" maxlength="80" required placeholder="United States"></div>
+            <div><label for="cd-postal">ZIP / postal code</label><input id="cd-postal" name="postal_code" type="text" autocomplete="postal-code" maxlength="30" placeholder="Or N/A if none" required></div>
+          </div>
+          <input type="hidden" name="request_id" id="cd-request-id" value="pending-reference">
+          <input type="hidden" name="product" value="Intentional Noise Custom Audio CD">
+          <input type="hidden" name="base_price" value="USD 19.95 + S&amp;H and applicable tax">
+          <input type="hidden" name="_subject" value="Intentional Noise — Custom CD order request">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://intentionalnoise.com/custom-cd-thanks.html">
+          <div class="honey" aria-hidden="true"><label for="cd-website">Leave this field empty</label><input id="cd-website" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="cd-send" type="submit">Send my track list — request CD</button>
+          <p id="cd-order-note" class="small">No payment is taken now. We confirm your track selection fits on one audio CD, quote shipping and handling, and arrange payment before production.</p>
+          <p id="cd-privacy" class="small">Your information is used for this order request and is not added to a marketing list. Requests are delivered through <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a>.</p>
+        </fieldset>
+      </form>
+    </div>
+  </section>
   <section id="thanksgiving-2026" aria-labelledby="thanksgiving-2026-heading">
     <h2 id="thanksgiving-2026-heading">FREE Thanksgiving CD — physical copy</h2>
     <div class="featured-release">
@@ -308,6 +403,50 @@
     </section>
     <p class="small merch-note">Catalog and displayed prices checked December 23, 2026. For updated availability, pricing and order information, <a href="https://direct.distrokid.com/intentionalnoise/home" target="_blank" rel="noopener noreferrer">visit the live DistroKid Direct storefront</a>.</p>
   </section></main>
+  <script>
+    (() => {
+      "use strict";
+      const form = document.getElementById("custom-cd-form");
+      const list = document.getElementById("cd-tracks");
+      const picker = document.getElementById("cd-picker");
+      const option = document.getElementById("cd-track-option");
+      const counter = document.getElementById("cd-track-count");
+      const request = document.getElementById("cd-request-id");
+      const add = document.getElementById("cd-add-track");
+      if (!form || !list || !picker || !option || !counter || !request || !add) return;
+      const random = new Uint32Array(2);
+      if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(random);
+      else random[0] = Date.now() >>> 0;
+      request.value = "INCD-" + new Date().toISOString().slice(0,10).replace(/-/g,"") + "-" +
+        Array.from(random, n => n.toString(16).padStart(8,"0")).join("").toUpperCase();
+      const lines = () => list.value.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+      function updateCount() {
+        const n = lines().length;
+        counter.textContent = n + (n === 1 ? " track selected" : " tracks selected");
+        list.setCustomValidity(n ? "" : "Please enter at least one track.");
+      }
+      picker.hidden = false;
+      counter.hidden = false;
+      add.addEventListener("click", () => {
+        if (!option.value) { option.focus(); return; }
+        const current = lines();
+        if (!current.includes(option.value)) {
+          const next = current.concat(option.value).join("\n");
+          if (next.length <= list.maxLength) list.value = next;
+        }
+        option.value = "";
+        updateCount();
+        list.focus();
+      });
+      list.addEventListener("input", updateCount);
+      form.addEventListener("submit", event => {
+        if (form.elements._honey.value) { event.preventDefault(); return; }
+        if (!lines().length) { event.preventDefault(); updateCount(); list.reportValidity(); return; }
+        list.value = lines().join("\n");
+      });
+      updateCount();
+    })();
+  </script>
   <footer>© 2026 Intentional Noise · One God · One People · One Heart</footer>
 </body>
 </html>
